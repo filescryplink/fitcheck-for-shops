@@ -1,0 +1,8 @@
+{
+  "name": "fitcheck-for-shops",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AI virtual try-on for small fashion shops, powered by the Clothsy AI try-on API.",
+  "scripts": { "dev": "npx serve public", "test": "node --check api/tryon.js && node --check api/health.js && echo syntax-ok" }
+}
